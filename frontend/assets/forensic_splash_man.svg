@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <!-- Pure white background -->
+  <rect width="260" height="260" fill="#FFFFFF"/>
+
+  <!-- Subtle floor shadow -->
+  <ellipse cx="122" cy="240" rx="68" ry="9" fill="#E5E7EB"/>
+
+  <!-- Trench coat body / shoulders -->
+  <path d="M58 238 C58 184 74 156 120 156 C166 156 184 184 184 238 Z" fill="#1E293B" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Coat lapels -->
+  <path d="M98 158 L120 202 L142 158 L134 156 L120 182 L106 156 Z" fill="#334155" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Shirt & cyan tie -->
+  <path d="M108 157 L120 198 L132 157 Z" fill="#F8FAFC"/>
+  <path d="M117 166 L123 166 L125 186 L120 196 L115 186 Z" fill="#0891B2"/>
+  <rect x="115.5" y="160" width="9" height="7" rx="2" fill="#00B8DF"/>
+
+  <!-- Neck -->
+  <rect x="108" y="138" width="24" height="22" rx="8" fill="#F1C29B" stroke="#0F172A" stroke-width="2.5"/>
+
+  <!-- Head -->
+  <ellipse cx="120" cy="108" rx="34" ry="38" fill="#F6CCA8" stroke="#0F172A" stroke-width="3"/>
+  <!-- Ears -->
+  <ellipse cx="86" cy="110" rx="7" ry="10" fill="#F1C29B" stroke="#0F172A" stroke-width="2.5"/>
+  <ellipse cx="154" cy="110" rx="7" ry="10" fill="#F1C29B" stroke="#0F172A" stroke-width="2.5"/>
+
+  <!-- Hair -->
+  <path d="M84 102 C84 68 102 58 122 58 C144 58 156 72 156 102 C150 86 138 78 120 78 C102 78 92 86 84 102 Z" fill="#1E293B" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Classic detective fedora hat -->
+  <ellipse cx="120" cy="76" rx="50" ry="10" fill="#0F172A"/>
+  <path d="M84 74 L92 44 C95 36 108 38 120 42 C132 38 145 36 148 44 L156 74 Z" fill="#1E293B" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Hat band (cyan accent) -->
+  <rect x="86" y="66" width="68" height="7" rx="3" fill="#0891B2"/>
+
+  <!-- Eyes & eyebrows -->
+  <path d="M100 100 Q107 95 114 99" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126 99 Q133 95 140 100" fill="none" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="107" cy="109" r="3.5" fill="#0F172A"/>
+  <circle cx="133" cy="109" r="3.5" fill="#0F172A"/>
+  <circle cx="108" cy="108" r="1.1" fill="#FFFFFF"/>
+  <circle cx="134" cy="108" r="1.1" fill="#FFFFFF"/>
+
+  <!-- Nose -->
+  <path d="M120 112 L117 122 L123 122" fill="none" stroke="#B77F58" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Confident smile -->
+  <path d="M111 130 Q120 136 129 129" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Arm holding magnifying glass -->
+  <path d="M168 188 L194 176 L190 198 L164 208 Z" fill="#1E293B" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Magnifying glass handle -->
+  <line x1="192" y1="154" x2="210" y2="188" stroke="#0F172A" stroke-width="11" stroke-linecap="round"/>
+  <line x1="192" y1="154" x2="210" y2="188" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Hand gripping handle -->
+  <circle cx="198" cy="176" r="13" fill="#F6CCA8" stroke="#0F172A" stroke-width="2.5"/>
+
+  <!-- Magnifying glass lens & rim -->
+  <circle cx="178" cy="126" r="32" fill="#BAE6FD" fill-opacity="0.72" stroke="#0F172A" stroke-width="7"/>
+  <circle cx="178" cy="126" r="32" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <!-- Lens glare highlight -->
+  <path d="M160 118 A20 20 0 0 1 178 104" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="163" cy="134" r="3" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>

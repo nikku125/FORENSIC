@@ -1,0 +1,31 @@
+# Private forensic data, databases, logs, and recovered artifacts (NEVER commit)
+data/
+*.dd
+*.raw
+*.e01
+*.E01
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Large local binaries / installers / toolchains
+tools/
+build/
+dist/
+release/
+*.exe
+*.dmg
+*.sha256
+
+# Python caches, environments, and secrets
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
